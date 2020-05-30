@@ -5,7 +5,7 @@
 ![Coveralls github](https://img.shields.io/coveralls/github/KonnexionsGmbH/plsql_parser.svg)
 ![GitHub release](https://img.shields.io/github/release/KonnexionsGmbH/plsql_parser.svg)
 ![GitHub Release Date](https://img.shields.io/github/release-date/KonnexionsGmbH/plsql_parser.svg)
-![GitHub commits since latest release](https://img.shields.io/github/commits-since/KonnexionsGmbH/plsql_parser/1.3.1.svg)
+![GitHub commits since latest release](https://img.shields.io/github/commits-since/KonnexionsGmbH/plsql_parser/1.3.3.svg)
 
 ### The documentation consists of the following parts:
 
